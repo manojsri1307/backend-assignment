@@ -1,0 +1,35 @@
+.register-container {
+  width: 350px;
+  margin: 60px auto;
+  padding: 30px;
+  border-radius: 10px;
+  background-color: #f5f5f5;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+.register-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.register-container input,
+.register-container select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+.register-container button {
+  width: 100%;
+  padding: 10px;
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.register-container a {
+  display: block;
+  text-align: center;
+  margin-top: 15px;
+}
